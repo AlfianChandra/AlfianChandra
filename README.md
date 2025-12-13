@@ -95,7 +95,9 @@ const alfianChandra = {
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=AlfianChandra&theme=algolia&no-frame=false&no-bg=false&margin-w=4&row=2&column=4)](https://github.com/ryo-ma/github-profile-trophy)
+<a href="https://github.com/AlfianChandra">
+  <img src="https://github-profile-trophy.vercel.app/?username=AlfianChandra&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&column=7" alt="Trophy" />
+</a>
 
 </div>
 
