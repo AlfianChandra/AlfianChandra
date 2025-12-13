@@ -166,10 +166,10 @@ interface CurrentProjects {
 
 <div align="center">
 
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+
 ### 💀 *"Code is poetry, bugs are typos, and I'm the editor with a flamethrower."* 💀
 
-![Snake animation](https://raw.githubusercontent.com/AlfianChandra/AlfianChandra/output/github-contribution-grid-snake-dark.svg)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&animation=twinkling"/>
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
 </div>
