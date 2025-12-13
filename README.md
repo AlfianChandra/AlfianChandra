@@ -17,7 +17,7 @@
 ```javascript
 const alfianChandra = {
     title: "Full-Stack Overlord & System Architect",
-    location: "Palembang, Indonesia 🇮🇩",
+    location: "Jambi, Indonesia 🇮🇩",
     company: "Pertamina EP Jambi Field",
     achievement: "🏆 1st Place - SKK Migas IOC Digital Hackathon 2025",
     expertise: ["Web Domination", "Mobile Conquest", "IoT Wizardry", "ML Sorcery"],
