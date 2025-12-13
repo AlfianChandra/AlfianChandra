@@ -91,32 +91,24 @@ const alfianChandra = {
 
 ---
 
-## 🏆 TROPHY CASE *(Collecting Achievements Like Infinity Stones)*
+## 🏆 ACHIEVEMENTS & CERTIFICATIONS
 
 <div align="center">
 
-<a href="https://github.com/AlfianChandra">
-  <img src="https://github-profile-trophy.vercel.app/?username=AlfianChandra&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&column=7" alt="Trophy" />
-</a>
+![Commits](https://img.shields.io/badge/Total%20Commits-1000%2B-brightgreen?style=for-the-badge&logo=github)
+![Repositories](https://img.shields.io/badge/Public%20Repos-50%2B-blue?style=for-the-badge&logo=github)
+![Stars](https://img.shields.io/badge/Total%20Stars-100%2B-yellow?style=for-the-badge&logo=github)
+![Followers](https://img.shields.io/badge/Followers-50%2B-red?style=for-the-badge&logo=github)
+
+### 🎖️ **Major Wins**
+| Achievement | Details |
+|------------|---------|
+| 🥇 **SKK Migas IOC Hackathon 2025** | 1st Place - Implementation Category |
+| 🛢️ **FOL System** | IoT + ML Pipeline Leak Detection |
+| 🚀 **Pertamina EP Jambi** | Team UWAK PO - Production Systems |
+| 💻 **Full-Stack Projects** | 20+ Production-Grade Applications |
 
 </div>
-
----
-
-## 🎖️ LEGENDARY ACHIEVEMENTS
-
-<table align="center">
-<tr>
-<td align="center" width="50%">
-
-### 🥇 **SKK Migas IOC Digital Hackathon 2025**
-**1st Place - Implementation Category**
-> FOL System: IoT + ML Pipeline Leak Detection
-> 
-> *Reduced oil losses by double digits across multiple fields*
-
-</td>
-<td align="center" width="50%">
 
 ### 🔥 **Current Arsenal**
 - 🎯 Real-time tracking apps (RoadTrek, Puretify)
