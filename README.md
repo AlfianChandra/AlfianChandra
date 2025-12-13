@@ -95,7 +95,7 @@ const alfianChandra = {
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=AlfianChandra&theme=radical&no-frame=true&no-bg=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=AlfianChandra&theme=algolia&no-frame=false&no-bg=false&margin-w=4&row=2&column=4)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
