@@ -139,13 +139,14 @@ interface CurrentProjects {
 ## 🎮 WHEN NOT CODING...
 
 <div align="center">
-```
-[████████████████████████████████] 100% Coffee Consumed
-[██████████░░░░░░░░░░░░░░░░░░░░░░]  33% Sleep Achieved  
-[████████████████████████████████] 100% Debugging Skills
-[████████████████████████████░░░░]  90% Patience Level
-[████████████████████████████████] 100% Meme Knowledge
-```
+
+| Stat | Progress | Percentage |
+|------|----------|------------|
+| ☕ Coffee Consumed | ![](https://geps.dev/progress/100?dangerColor=FF6B6B&warningColor=FFA500&successColor=4CAF50) | 100% |
+| 😴 Sleep Achieved | ![](https://geps.dev/progress/33?dangerColor=FF6B6B&warningColor=FFA500&successColor=4CAF50) | 33% |
+| 🐛 Debugging Skills | ![](https://geps.dev/progress/100?dangerColor=FF6B6B&warningColor=FFA500&successColor=4CAF50) | 100% |
+| 🧘 Patience Level | ![](https://geps.dev/progress/90?dangerColor=FF6B6B&warningColor=FFA500&successColor=4CAF50) | 90% |
+| 😂 Meme Knowledge | ![](https://geps.dev/progress/100?dangerColor=FF6B6B&warningColor=FFA500&successColor=4CAF50) | 100% |
 
 </div>
 
