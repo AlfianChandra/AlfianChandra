@@ -12,12 +12,12 @@
 
 ## 👋 Hi, I'm Alfian
 
-I'm a full-stack developer from **Jambi, Indonesia 🇮🇩**, working where web apps meet the physical world: dashboards, real-time tracking, IoT sensors, and machine learning.
+I'm a full-stack developer from **Indonesia 🇮🇩**, working where web apps meet the physical world: dashboards, real-time tracking, IoT sensors, and machine learning.
 
 ```js
 const alfian = {
   alias: "afcdev",
-  location: "Jambi, Indonesia",
+  location: "Indonesia",
   company: "Pertamina EP Jambi Field",
   focus: ["Web", "Mobile", "IoT", "AI / ML"],
   motto: "If it compiles, ship it. If it breaks, blame DNS.",
