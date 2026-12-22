@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Alfian Chandra, full-stack developer from Jambi, Indonesia">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#161b33"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; }
+    .name { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; font-weight: 800; font-size: 68px; letter-spacing: 2px; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    .pulse { stroke-dasharray: 90 1110; animation: flow 4s linear infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes flow { from { stroke-dashoffset: 1200; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor, .pulse { animation: none; } }
+  </style>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+  <circle cx="34" cy="32" r="7" fill="#ff5f56"/>
+  <circle cx="58" cy="32" r="7" fill="#ffbd2e"/>
+  <circle cx="82" cy="32" r="7" fill="#27c93f"/>
+  <text x="1170" y="37" text-anchor="end" font-size="16" fill="#64748b">~/afcdev</text>
+
+  <text x="80" y="108" font-size="22" fill="#4ade80">$ <tspan fill="#94a3b8">whoami</tspan></text>
+  <text x="78" y="188" class="name" fill="#f8fafc">ALFIAN CHANDRA</text>
+  <text x="80" y="236" font-size="24" fill="url(#ac)">Full-stack developer · Web · Mobile · IoT · AI/ML</text>
+  <text x="80" y="286" font-size="20" fill="#94a3b8">Jambi, Indonesia <tspan class="cursor" fill="#22d3ee">▋</tspan></text>
+
+  <rect x="0" y="318" width="1200" height="2" fill="#ffffff" fill-opacity="0.08"/>
+  <line class="pulse" x1="0" y1="319" x2="1200" y2="319" stroke="url(#bg)" stroke-width="3"/>
+  <line class="pulse" x1="0" y1="319" x2="1200" y2="319.01" stroke="#22d3ee" stroke-width="3"/>
+</svg>
